@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pribadi</title>
+
+    <link rel="stylesheet" href="blogprib.css">
+</head>
+<body>
+
+<header class="nav">
+
+    <h1>Website Pribadi</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#Beranda">Beranda</a></li>
+            <li><a href="#Tentang">Tentang</a></li>
+            <li><a href="#Form">Form</a></li>
+            <li><a href="#Kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="Beranda" id="Beranda">
+
+    <h2>Selamat Datang</h2>
+
+    <p>
+        Selamat datang di website Bagus Arasyiid Ramdhani.
+    </p>
+
+</section>
+
+<section class="Tentang" id="Tentang">
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <h1>About</h1>
+
+            <p>
+                Nama saya Bagus Arasyiid Ramdhani dan biasa dipanggil dengan Bagus/Ramdhan.
+            </p>
+
+            <p>
+                Saya lahir di Purbalingga, 17 Agustus 2010.
+            </p>
+
+            <p>
+                Saya kini duduk di bangku kelas 10
+                dengan jurusan Pengembangan Perangkat Lunak dan Gim.
+            </p>
+
+            <p>
+                Saya termasuk anak yang aktif dalam berbagai kegiatan di sekolah,
+                seperti ekstrakurikuler dan perlombaan. Saya juga termasuk anak yang
+                senang mencoba berbagai hal baru dan mengekspresikan skill yang saya miliki.
+            </p>
+
+            <p>
+                Motto Hidup saya: "Kegagalan bukanlah tanda berakhirnya perjuangan tetapi itu adalah awal menuju kesuksesan."
+            </p>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="WhatsApp Image 2026-05-18 at 19.43.17.jpeg" alt="Foto Saya">
+
+        </div>
+
+    </div>
+
+    <h1 class="judul-pengalaman">Pengalaman</h1>
+    
+    <div class="card-container">
+
+        <div class="card">
+
+            <img src="WhatsApp Image 2026-05-24 at 20.20.36.jpeg" alt="Baca Puisi">
+
+            <h2>Baca Puisi</h2>
+
+            <p>23 September 2023</p>
+
+            <p>
+                Saya pernah mengikuti lomba Baca Puisi di Tingkat SE-EKS Keresidenan Banyumas,
+                bertempat di Perpustakaan Umum Kabupaten Purbalingga.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="Mapsi.jpeg" alt="MAPSI">
+
+            <h2>Mata Pelajaran Seni Islam (MAPSI)</h2>
+
+            <p>7 September 2024</p>
+
+            <p>
+                Saya juga pernah mengikuti lomba MAPSI kategori Pidato,
+                bertempat di SMA Muhammadiyah Purbalingga.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="Ftbi.jpeg" alt="FTBI">
+
+            <h2>Festival Tunas Bahasa Ibu</h2>
+
+            <p>14 September 2024</p>
+
+            <p>
+                Perlombaan ketiga yang saya ikuti di SMP, dan saya kategori Sesorah.
+                Bertempat di SMA Muhammadiyah Purbalingga.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="gjalansmk.jpeg" alt="GERAK JALAN">
+
+            <h2>GERAK JALAN</h2>
+
+            <p>12 Agustus 2025</p>
+
+            <p>
+                Perlombaan pertama yang saya ikuti di tingkat SMK, 
+                gerak jalan tingkat kecamatan.
+            </p>
+
+        </div>
+
+        <div class="card">
+            
+            <img src="Mapsismk.jpeg" alt="MAPSI SMK">
+
+            <h2>MAPSI SMK</h2>
+
+            <P>30 Agustus 2025</P>
+
+            <p>Perlombaan kedua yang saya ikuti di tingkat SMK dengan kategori pidato,
+               bertempat di SMK YPT 1 Purbalingga.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="Form">
+
+    <form class="form-data" id="background-color" onsubmit="simpanData(event)">
+
+        <fieldset>
+
+            <legend>Form</legend>
+
+            <div class="input-group">
+
+                <label>Nama Lengkap</label>
+
+                <input type="text" required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Alamat</label>
+
+                <textarea rows="4" required></textarea>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Tempat Lahir</label>
+
+                <input type="text" required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Tanggal Lahir</label>
+
+                <input type="date" required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Nomor HP</label>
+
+                <input type="number" required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Email</label>
+
+                <input type="email" required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <input type="password" required>
+
+            </div>
+
+        <div class="input-group">
+            <label>Jenis Kelamin</label>
+
+            <div class="radio-group">
+                <label class="radio-item">
+                    <input type="radio" name="jk" value="Laki-laki">
+                    <span>Laki-laki</span>
+                </label>
+
+                <label class="radio-item">
+                    <input type="radio" name="jk" value="Perempuan">
+                    <span>Perempuan</span>
+                </label>
+            </div>
+        </div>
+            <div class="input-group">
+
+                <label>Agama</label>
+
+                <select>
+
+                    <option>Islam</option>
+                    <option>Kristen</option>
+                    <option>Katolik</option>
+                    <option>Hindu</option>
+                    <option>Buddha</option>
+                    <option>Konghucu</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+    <label>Hobi</label>
+
+    <div class="checkbox-group">
+
+        <label>
+            <input type="checkbox">
+            Membaca
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Olahraga
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Gaming
+        </label>
+
+    </div>
+
+</div>
+
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Submit
+            </button>
+
+        </fieldset>
+
+    </form>
+
+    <div id="hasilData"></div>
+
+</section>
+
+<section class="Kontak" id="Kontak">
+
+    <h2>Kontak</h2>
+
+    <p>WhatsApp : +62 271-8765-5389</p>
+
+    <p>Instagram : @rdva_yx</p>
+
+    <p>Tiktok : @bagus__bae</p>
+
+    <hr>
+
+    <p>Copyright © Ramdhan</p>
+
+</section>
+
+<script>
+
+function simpanData(event){
+
+    event.preventDefault();
+
+    let form = document.querySelector(".form-data");
+
+    let inputs = form.querySelectorAll("input");
+    let textarea = form.querySelector("textarea");
+    let select = form.querySelector("select");
+
+    let nama = inputs[0].value;
+    let alamat = textarea.value;
+    let tempat = inputs[1].value;
+    let tanggal = inputs[2].value;
+    let nomor = inputs[3].value;
+    let email = inputs[4].value;
+    let password = inputs[5].value;
+
+    let gender = "";
+
+    if(inputs[6].checked){
+        gender = "Laki-laki";
+    }
+
+    if(inputs[7].checked){
+        gender = "Perempuan";
+    }
+
+    let agama = select.value;
+
+    let hobi = [];
+
+    if(inputs[8].checked){
+        hobi.push("Membaca");
+    }
+
+    if(inputs[9].checked){
+        hobi.push("Olahraga");
+    }
+
+    if(inputs[10].checked){
+        hobi.push("Gaming");
+    }
+
+    let passwordTampil = "*".repeat(password.length);
+
+    let card = document.createElement("div");
+
+    card.classList.add("hasil-card");
+
+    card.innerHTML = `
+
+        <h2>${nama}</h2>
+
+        <p><b>Alamat:</b> ${alamat}</p>
+
+        <p><b>Tempat Lahir:</b> ${tempat}</p>
+
+        <p><b>Tanggal Lahir:</b> ${tanggal}</p>
+
+        <p><b>Nomor HP:</b> ${nomor}</p>
+
+        <p><b>Email:</b> ${email}</p>
+
+        <p><b>Password:</b> ${passwordTampil}</p>
+
+        <p><b>Jenis Kelamin:</b> ${gender}</p>
+
+        <p><b>Agama:</b> ${agama}</p>
+
+        <p><b>Hobi:</b> ${hobi.join(", ")}</p>
+
+    `;
+    alert("Form berhasil dikirim!");
+
+    document.getElementById("hasilData").appendChild(card);
+
+    form.reset();
+
+}
+</script>
+
+</body>
+</html>
